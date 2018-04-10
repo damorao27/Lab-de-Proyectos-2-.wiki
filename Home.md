@@ -43,4 +43,11 @@ Dichos valores son recibidos por un microcontrolador Arduino Uno el cual se comu
 
 ![imagen5](https://user-images.githubusercontent.com/22506126/38587323-115bc288-3cef-11e8-9890-988461d7e781.jpg)
 
+La realización de nuestro proyecto implico el montaje y la adquisición de variables de interés de todo un sistema de control a lazo abierto. El cual posteriormente puede ser retroalimentado y controlado a través de motores de paso, válvulas, y un sistema de refrigeración. 
+
+![imagen6](https://user-images.githubusercontent.com/22506126/38587342-1d17dfda-3cef-11e8-8bb9-e9ce3e20fa6a.jpg)
+
+
+
+
 
