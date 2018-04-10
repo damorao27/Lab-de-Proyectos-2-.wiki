@@ -1,2 +1,0 @@
-=head3 Sistema de Monitoreo de Mezclas Industriales
-=head3 Laboratorio de Proyectos II EC3883
