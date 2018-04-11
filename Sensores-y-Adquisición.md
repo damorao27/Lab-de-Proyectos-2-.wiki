@@ -1,6 +1,4 @@
-# Sensores
-
-## Sensores y Adquisición
+# Sensores y Adquisición
 
 ### Fotodiodo y Fotortransistor
 Mediante el uso de fototransistores, nuestro sistema de monitoreo de mezclas industriales tiene la capacidad de medir el tiempo de flujo y la cantidad de sustancias añadidas a las mezclas. Lo que le permite mantener un registro de la pureza de las soluciones y variables de interés como masa, y densidad. 
