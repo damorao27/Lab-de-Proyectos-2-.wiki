@@ -14,7 +14,7 @@
 1. [Sensores y Adquisición](https://github.com/damorao27/Lab-de-Proyectos-2-/wiki/Sensores-y-Adquisici%C3%B3n)
 1. [Interfaz de Usuario en LabVIEW](https://github.com/damorao27/Lab-de-Proyectos-2-/wiki/Interfaz-de-Usuario-en-LabVIEW)
 1. [Datasheets y Componentes](https://github.com/damorao27/Lab-de-Proyectos-2-/wiki/Datasheets-y-Componentes)
-1. [Montaje Final](https://github.com/damorao27/Lab-de-Proyectos-2-/issues/1)
+1. [Montaje Final](https://github.com/damorao27/Lab-de-Proyectos-2-/wiki/Montaje-Final)
 
 
 
