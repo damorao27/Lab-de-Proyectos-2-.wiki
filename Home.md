@@ -53,4 +53,13 @@ La realización de nuestro proyecto implico el montaje y la adquisición de vari
 
 En resumen el Sistema de Monitoreo de Mezclas Industriales determina datos de interes de la planta a traves de los sensores digitales y analogicos, los cuales envian su inforación al DEMOQE o al arduino esclavo, para posteriormente hacer un muestreo dinamico de dichas variables en la plataforma de LabView, la cual luego envia la información a una base de datos, con la posibilidad de adaptarla a una app web.
 
+***
+## Montaje Final 
+![montaje](https://user-images.githubusercontent.com/22506126/38591718-158df0e4-3d06-11e8-80e4-6e23ad48548b.jpg)
+
+
+***
+## Lista de Componentes 
+
+![componentes](https://user-images.githubusercontent.com/22506126/38591517-192a0234-3d05-11e8-94e4-bebfe2b6a857.jpg)
 
