@@ -1,5 +1,7 @@
 # Canal de Adquisición
 
+## Circuito de acondicionamiento para los sensores Digitales: 
+
 Para el canal de adquisicón digital se utilizó un el integrado 7404 , a continuación se presenta el Datasheet:
 ### Pines del Integrado 7404
 
@@ -20,11 +22,10 @@ Para el canal de adquisicón analogico se utilizó un el integrado LM324, a cont
 
 
 ***
-
 ## Circuito de acondicionamiento para los sensores Analógicos: 
 
 Para el canal de adquisicón analogico se utilizó un el integrado LM324, a continuación se presenta el Datasheet:
-### Pines del Amplificador LM#24
+### Pines del Amplificador LM324
 ![lm324](https://user-images.githubusercontent.com/22506126/38622007-31274278-3d70-11e8-8e7b-f3ba145c6ad7.jpg)
 
 
