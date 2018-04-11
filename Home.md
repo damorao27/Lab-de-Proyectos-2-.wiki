@@ -14,6 +14,7 @@
 1. [Sensores y Adquisición](https://github.com/damorao27/Lab-de-Proyectos-2-/wiki/Sensores-y-Adquisici%C3%B3n)
 1. [Interfaz de Usuario en LabVIEW](https://github.com/damorao27/Lab-de-Proyectos-2-/wiki/Interfaz-de-Usuario-en-LabVIEW)
 1. [Datasheets y Componentes](https://github.com/damorao27/Lab-de-Proyectos-2-/wiki/Datasheets-y-Componentes)
+1. [Montaje Final](https://github.com/damorao27/Lab-de-Proyectos-2-/issues/1)
 
 ## Objetivos del Proyecto:
 El objetivo de este proyecto es el de aplicar los conocimientos de adquisición de señales digitales y analógicas empleando un microcontrolador, para su posterior procesamiento e impresión en una interfaz de usuario.  
@@ -25,9 +26,4 @@ Tomando en cuenta las necesidades de las empresas de monitorear y controlar la c
 
 
 
-***
-## Montaje Final 
-![montaje](https://user-images.githubusercontent.com/22506126/38591718-158df0e4-3d06-11e8-80e4-6e23ad48548b.jpg)
 
-
-***
