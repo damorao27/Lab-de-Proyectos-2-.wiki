@@ -1,10 +1,8 @@
 # Códigos
 ## DEMOQE18
-[Events.c](https://github.com/damorao27/Lab-de-Proyectos-2-/blob/master/Events.c)
-
-1. [Código del Demoqe](https://github.com/damorao27/Lab-de-Proyectos-2-/blob/master/DEMOQE)
-
+1. [Main](https://github.com/damorao27/Lab-de-Proyectos-2-/tree/master/Sources)
+1. [Firmware](https://github.com/damorao27/Lab-de-Proyectos-2-/tree/master/Tankebien)
 ## Arduino
-1. [Sensor de Temperatura y Humedad Arduino](https://github.com/damorao27/Lab-de-Proyectos-2-/blob/master/Sensor_de_Temperatura_Arduino)
-
+1. [Sensor de Temperatura](https://github.com/damorao27/Lab-de-Proyectos-2-/tree/master/Sensor%20de%20Temperatura%20Arduino)
 ## LabView
+1. [Interfaz Grafica en LabVIEW](https://github.com/damorao27/Lab-de-Proyectos-2-/tree/master/LabView)
