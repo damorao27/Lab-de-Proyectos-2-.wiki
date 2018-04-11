@@ -16,14 +16,5 @@
 1. [Datasheets y Componentes](https://github.com/damorao27/Lab-de-Proyectos-2-/wiki/Datasheets-y-Componentes)
 1. [Montaje Final](https://github.com/damorao27/Lab-de-Proyectos-2-/issues/1)
 
-## Objetivos del Proyecto:
-El objetivo de este proyecto es el de aplicar los conocimientos de adquisición de señales digitales y analógicas empleando un microcontrolador, para su posterior procesamiento e impresión en una interfaz de usuario.  
-
-## Justificación:
-Tomando en cuenta las necesidades de las empresas de monitorear y controlar la calidad de sus productos, este proyecto surge como una iniciativa práctica y eficiente para cumplir con los requisitos de dicho problema. Brindando seguridad, control e información precisa a los usuarios de nuestra plataforma de monitoreo. 
-
-![imagen2](https://user-images.githubusercontent.com/22506126/38586682-bc60f52a-3cec-11e8-9b3f-b5d3aec92511.jpg)
-
-
 
 
